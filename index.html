@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FITZONE Gym & Fitness Center</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<!-- Font Awesome for professional social icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth;}
+  body{background:#0a0a0a;color:#f1f1f1;line-height:1.6;}
+  a{text-decoration:none;color:inherit;}
+  .container{width:90%;max-width:1200px;margin:auto;}
+
+  /* Header */
+  header{background:#111;position:sticky;top:0;z-index:1000;padding:15px 0;border-bottom:1px solid #222;}
+  nav{display:flex;justify-content:space-between;align-items:center;}
+  .logo{font-size:1.8rem;font-weight:700;color:#ff2e63;}
+  .logo span{color:#fff;}
+  .nav-links{display:flex;gap:25px;list-style:none;flex-wrap:wrap;}
+  .nav-links a{font-weight:500;transition:0.3s;}
+  .nav-links a:hover{color:#ff2e63;}
+
+  /* Hero */
+  .hero{background:url('https://images.unsplash.com/photo-1534258936925-c58bed479fcb?q=80&w=1200') center/cover no-repeat;height:90vh;display:flex;align-items:center;position:relative;}
+  .hero::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,0.6);}
+  .hero-content{position:relative;z-index:2;max-width:600px;}
+  .hero h1{font-size:3rem;line-height:1.2;margin-bottom:15px;}
+  .hero h1 span{color:#ff2e63;}
+  .btn{background:#ff2e63;color:#fff;padding:12px 28px;border-radius:30px;font-weight:600;transition:0.3s;display:inline-block;margin-top:15px;border:none;cursor:pointer;}
+  .btn:hover{background:#fff;color:#ff2e63;}
+
+  /* Sections */
+  section{padding:80px 0;}
+  .section-title{text-align:center;margin-bottom:50px;}
+  .section-title h2{font-size:2.2rem;color:#ff2e63;margin-bottom:10px;}
+  .section-title p{color:#bbb;max-width:600px;margin:auto;}
+
+  /* About */
+  .about{display:flex;gap:40px;align-items:center;flex-wrap:wrap;}
+  .about img{width:100%;max-width:500px;border-radius:12px;}
+  .about-text{flex:1;}
+
+  /* Services */
+  .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;}
+  .card{background:#111;padding:25px;border-radius:12px;border:1px solid #222;transition:0.3s;}
+  .card:hover{transform:translateY(-5px);border-color:#ff2e63;}
+  .card i{font-size:2rem;color:#ff2e63;margin-bottom:15px;}
+  .card h3{margin-bottom:10px;}
+
+  /* Trainers */
+  .trainers{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;}
+  .trainer{background:#111;border-radius:12px;overflow:hidden;text-align:center;border:1px solid #222;}
+  .trainer img{width:100%;height:280px;object-fit:cover;}
+  .trainer h3{margin:15px 0 5px;}
+  .trainer p{color:#bbb;font-size:0.9rem;margin-bottom:15px;}
+
+  /* Pricing */
+  .pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;}
+  .price-card{background:#111;padding:30px;border-radius:12px;border:1px solid #222;text-align:center;}
+  .price-card h3{color:#ff2e63;margin-bottom:10px;}
+  .price{font-size:2.5rem;font-weight:700;margin:15px 0;}
+  .price-card ul{list-style:none;margin:20px 0;text-align:left;}
+  .price-card ul li{padding:8px 0;border-bottom:1px dashed #222;}
+
+  /* Testimonials */
+  .testimonials{background:#111;}
+  .testi{max-width:700px;margin:auto;text-align:center;font-style:italic;color:#ccc;}
+
+  /* Contact */
+  .contact-wrap{display:flex;gap:40px;flex-wrap:wrap;}
+  .contact-form{flex:1;}
+  .contact-form input,.contact-form textarea{width:100%;padding:12px;margin-bottom:15px;border:none;border-radius:8px;background:#1a1a1a;color:#fff;}
+  .contact-info{flex:1;}
+  .contact-info p{margin-bottom:12px;}
+
+  /* Footer */
+  footer{background:#000;padding:40px 0;text-align:center;border-top:1px solid #222;}
+  .socials{display:flex;gap:18px;justify-content:center;margin:20px 0;}
+  .socials a{width:45px;height:45px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#111;color:#fff;font-size:1.2rem;transition:0.3s;}
+  .socials a:hover{background:#ff2e63;color:#fff;}
+  footer p{color:#777;font-size:0.9rem;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">FIT<span>ZONE</span></div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#trainers">Trainers</a></li>
+        <li><a href="#pricing">Membership</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <h1>Transform Your Body, <span>Transform Your Life</span></h1>
+      <p>Join FITZONE - Faisalabad's premier fitness destination with world-class equipment, expert trainers, and a community that pushes you to be your best version.</p>
+      <a href="#pricing" class="btn">Get Started Today</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-title">
+      <h2>About FITZONE</h2>
+      <p>We are more than just a gym. We are a lifestyle.</p>
+    </div>
+    <div class="about">
+      <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=800" alt="Gym">
+      <div class="about-text">
+        <h3>Why Choose Us?</h3>
+        <p>At FITZONE, we believe fitness is a journey, not a destination. Founded in 2018, we have helped over 3000 members achieve their health goals with personalized training, nutrition guidance, and 24/7 support.</p>
+        <p>Our 10,000 sq ft facility is equipped with the latest cardio and strength machines, dedicated zones for CrossFit, Yoga, Zumba, and MMA. Clean environment, premium locker rooms, and certified trainers make us the #1 choice in Faisalabad.</p>
+        <p><b>Our Mission:</b> To build a stronger, healthier community by making fitness accessible, fun, and effective for everyone.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Services</h2>
+      <p>Everything you need under one roof</p>
+    </div>
+    <div class="services-grid">
+      <div class="card"><i class="fa-solid fa-dumbbell"></i><h3>Strength Training</h3><p>Olympic lifting platforms, power racks, and free weights for all levels.</p></div>
+      <div class="card"><i class="fa-solid fa-heart-pulse"></i><h3>Cardio Zone</h3><p>Latest treadmills, bikes, rowers with personal screens and heart rate tracking.</p></div>
+      <div class="card"><i class="fa-solid fa-people-group"></i><h3>Group Classes</h3><p>Zumba, Yoga, HIIT, Spinning, and Bootcamp classes 6 days a week.</p></div>
+      <div class="card"><i class="fa-solid fa-user-tie"></i><h3>Personal Training</h3><p>1-on-1 coaching with certified trainers to hit your specific goals faster.</p></div>
+      <div class="card"><i class="fa-solid fa-apple-whole"></i><h3>Nutrition Plans</h3><p>Custom diet and supplement guidance from certified nutritionists.</p></div>
+      <div class="card"><i class="fa-solid fa-spa"></i><h3>Recovery & Spa</h3><p>Sauna, steam room, and massage therapy to speed up recovery.</p></div>
+      <div class="card"><i class="fa-solid fa-child-reaching"></i><h3>Kids Fitness Zone</h3><p>Fun, safe, and supervised fitness programs for kids aged 8-16 to build healthy habits.</p></div>
+      <div class="card"><i class="fa-solid fa-vr-cardboard"></i><h3>Body Composition Scan</h3><p>Advanced InBody analysis to track fat %, muscle mass, and progress with detailed reports.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="trainers">
+  <div class="container">
+    <div class="section-title">
+      <h2>Meet Our Trainers</h2>
+      <p>Certified professionals to guide you</p>
+    </div>
+    <div class="trainers">
+      <div class="trainer">
+        <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=800" alt="">
+        <h3>Coach Ahmed</h3><p>Strength & Conditioning Expert - 8 Years Experience</p>
+      </div>
+      <div class="trainer">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=800" alt="">
+        <h3>Sara Khan</h3><p>Yoga & Pilates Instructor - Wellness Coach</p>
+      </div>
+      <div class="trainer">
+        <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?q=80&w=800" alt="">
+        <h3>Usman Ali</h3><p>CrossFit & MMA Trainer - National Athlete</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="container">
+    <div class="section-title">
+      <h2>Membership Plans</h2>
+      <p>Flexible plans for every goal and budget</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3>Basic</h3>
+        <div class="price">Rs. 8,000<span style="font-size:1rem;">/month</span></div>
+        <ul>
+          <li>Gym Access 6 Days</li><li>Cardio + Weights</li><li>Locker Facility</li><li>Free Fitness Assessment</li>
+        </ul>
+        <a href="#contact" class="btn">Join Now</a>
+      </div>
+      <div class="price-card" style="border:2px solid #ff2e63;">
+        <h3>Pro</h3>
+        <div class="price">Rs. 15,000<span style="font-size:1rem;">/month</span></div>
+        <ul>
+          <li>24/7 Gym Access</li><li>All Group Classes</li><li>2 PT Sessions/Month</li><li>Nutrition Consultation</li>
+        </ul>
+        <a href="#contact" class="btn">Join Now</a>
+      </div>
+      <div class="price-card">
+        <h3>Elite</h3>
+        <div class="price">Rs. 25,000<span style="font-size:1rem;">/month</span></div>
+        <ul>
+          <li>All Pro Benefits</li><li>8 PT Sessions/Month</li><li>Spa + Recovery Access</li><li>Guest Passes x4</li>
+        </ul>
+        <a href="#contact" class="btn">Join Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="container">
+    <div class="section-title">
+      <h2>What Members Say</h2>
+    </div>
+    <div class="testi">
+      "I lost 18kg in 4 months at FITZONE. The trainers actually care and the environment keeps you motivated. Best gym in Faisalabad!" - Ayesha R.
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-title">
+      <h2>Get In Touch</h2>
+      <p>Have questions? We are here to help</p>
+    </div>
+    <div class="contact-wrap">
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="text" placeholder="Subject">
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <h3>Visit Us</h3>
+        <p><i class="fa-solid fa-location-dot"></i> 123 Main Boulevard, D-Ground, Faisalabad</p>
+        <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+        <p><i class="fa-solid fa-envelope"></i> info@fitzone.pk</p>
+        <p><i class="fa-solid fa-clock"></i> Mon-Sat: 6AM - 11PM | Sun: 8AM - 8PM</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="logo">FIT<span>ZONE</span></div>
+    <div class="socials">
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+    <p>© 2026 FITZONE Gym & Fitness Center. All Rights Reserved.</p>
+  </div>
+</footer>
+
+</a>
+</body>
+</html>
